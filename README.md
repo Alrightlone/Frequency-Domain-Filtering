@@ -75,12 +75,13 @@ Restoration of an image corrupted by sinusoidal noise.
 
 ```text
 .
-├── main.m              # Main MATLAB script for all experiments
-├── hyper_para.m        # MATLAB script for cut-off frequency and filter order analysis
-├── beauty.png          # Input image file
-├── figures/            # Output folder for saved results
+├── main.m                 # Main MATLAB script for all experiments
+├── hyper_para.m           # MATLAB script for cut-off frequency and filter order analysis
+├── beauty.png             # Input image file
+├── DSP_final_project.pdf  # Final report
+├── figures/               # Output folder for saved results
 │   ├── Fig1.png
 │   ├── Fig2.png
 │   └── ...
-└── README.md           # Project documentation
+└── README.md              # Project documentation
 ```
